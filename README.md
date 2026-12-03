@@ -1,3 +1,5 @@
+<sub>December 1, 2026 · This project is deprecated. A rewrite from scratch is underway in a separate repository.</sub>
+
 # Jev Prune for Claude Code
 
 For experimental Codex CLI support, see [Codex CLI](CODEX.md).
